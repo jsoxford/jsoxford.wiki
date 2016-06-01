@@ -16,13 +16,13 @@ We'll be around from 18.30 if you need more time to set up.
 
 ## Contacts
 
-Ryan Brooks: 07841 757984, ryan@ryanbrooks.co.uk (slack - @ryan)
-Ben Foxall: 07540838982, benfoxall@gmail.com (slack - @ben)
-Pete West: 07565631681, peterjwest3@gmail.com (slack - @peterjwest)
+* Ryan Brooks: 07841 757984, ryan@ryanbrooks.co.uk (slack - @ryan)
+* Ben Foxall: 07540838982, benfoxall@gmail.com (slack - @ben)
+* Pete West: 07565631681, peterjwest3@gmail.com (slack - @peterjwest)
 
 ## Venue
 
-The venue is the Story Museum - http://www.storymuseum.org.uk/ just off St Aldates, there’s a courtyard through some big gates, and the stairs are in on the right side.  We're on the first floor - give a call if you can’t find us.
+The venue is the Story Museum - http://www.storymuseum.org.uk/ just off St Aldates ([Map](https://www.google.co.uk/maps/place/The+Story+Museum/@51.7506748,-1.2583186,17z/data=!4m5!3m4!1s0x0:0x37007a572c93207d!8m2!3d51.750698!4d-1.257986)), there’s a courtyard through some big gates, and the stairs are in on the right side.  We're on the first floor - give a call if you can’t find us.
 
 ## Travel
 

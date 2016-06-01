@@ -1,1 +1,1 @@
-* [information for speakers](speakers/info)
+* [information for speakers](Speaker-Info)

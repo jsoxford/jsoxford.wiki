@@ -1,1 +1,3 @@
-* [information for speakers](Speaker-Info)
+* [Information for Speakers](Speaker-Info)
+* [Information for Hosts](Hosting-Info)
+

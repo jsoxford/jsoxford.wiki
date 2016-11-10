@@ -66,7 +66,8 @@ Something along the lines of the following is useful to speakers so they know wh
 - Venue booking email template
 - Invoice details
 - pricing
-- Compering notes
+- Comparing notes
+- List of snacks/drinks (I feel like crisps and beer/cider/wine/soft drinks is basically the list, but just want to double check this)
 
 * create invoicing templates
 * draft checklist of things for hosts to cover/mention during the event (this one might be too fine grained and unnecessary, but putting it on here for reference)
